@@ -1,0 +1,238 @@
+.cart-container {
+  background: #1a2332;
+  min-height: 100vh;
+  padding: 140px 40px 40px;
+  color: #ffffff;
+
+  .cart-header {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+
+    h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0;
+    }
+  }
+
+  .empty-cart {
+    max-width: 600px;
+    margin: 100px auto;
+    text-align: center;
+    color: #64748b;
+
+    svg {
+      margin-bottom: 20px;
+      opacity: 0.5;
+    }
+
+    h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #94a3b8;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .cart-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .cart-table {
+    width: 100%;
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+
+    thead {
+      background: #334155;
+
+      th {
+        padding: 16px;
+        text-align: left;
+        font-weight: 600;
+        color: #94a3b8;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+    }
+
+    tbody {
+      tr {
+        border-top: 1px solid #334155;
+
+        &:hover {
+          background: #2d3748;
+        }
+
+        td {
+          padding: 20px 16px;
+          vertical-align: middle;
+        }
+      }
+    }
+
+    .product-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+
+      img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 8px;
+        flex-shrink: 0;
+      }
+
+      .product-details {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        .product-name {
+          font-weight: 500;
+          font-size: 16px;
+        }
+
+        .product-description {
+          font-size: 13px;
+          color: #94a3b8;
+          line-height: 1.4;
+        }
+      }
+    }
+
+    .price, .total {
+      font-weight: 600;
+      color: #60a5fa;
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      button {
+        width: 30px;
+        height: 30px;
+        border: none;
+        background: #334155;
+        color: white;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 18px;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #475569;
+        }
+      }
+
+      span {
+        min-width: 30px;
+        text-align: center;
+        font-weight: 600;
+      }
+    }
+
+    .actions {
+      .btn-remove {
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        color: #ef4444;
+        padding: 8px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+          background: rgba(239, 68, 68, 0.2);
+        }
+      }
+    }
+  }
+
+  .cart-summary {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    margin-left: auto;
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+      font-size: 16px;
+      color: #94a3b8;
+
+      &.total-row {
+        padding-top: 15px;
+        border-top: 1px solid #334155;
+        font-size: 20px;
+        font-weight: 700;
+        color: #ffffff;
+
+        .amount {
+          color: #60a5fa;
+        }
+      }
+
+      .amount {
+        font-weight: 600;
+      }
+    }
+
+    .cart-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 25px;
+
+      button {
+        flex: 1;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .btn-continue {
+        background: #10b981;
+        color: white;
+
+        &:hover {
+          background: #059669;
+        }
+      }
+
+      .btn-clear {
+        background: #334155;
+        color: white;
+
+        &:hover {
+          background: #475569;
+        }
+      }
+
+      .btn-checkout {
+        background: #3b82f6;
+        color: white;
+
+        &:hover {
+          background: #2563eb;
+          transform: translateY(-1px);
+        }
+      }
+    }
+  }
+}
+

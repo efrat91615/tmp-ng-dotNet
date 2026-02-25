@@ -1,0 +1,121 @@
+.orders-container {
+  background: #1a2332;
+  min-height: 100vh;
+  padding: 140px 40px 40px;
+  color: #ffffff;
+
+  .orders-header {
+    max-width: 1400px;
+    margin: 0 auto 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+  }
+
+  .btn-start-dashboard {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    &:hover {
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(59, 130, 246, 0.4);
+    }
+  }
+
+  .no-orders {
+    max-width: 1400px;
+    margin: 4rem auto;
+    text-align: center;
+    color: #64748b;
+    font-size: 18px;
+  }
+
+  .orders-list {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+  }
+
+  .order-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      border-color: #475569;
+    }
+
+    .order-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #334155;
+
+      h3 {
+        margin: 0;
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      .order-status {
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        background: #334155;
+        color: #94a3b8;
+
+        &.active {
+          background: rgba(34, 197, 94, 0.1);
+          color: #22c55e;
+        }
+      }
+    }
+
+    .order-details {
+      p {
+        margin: 8px 0;
+        color: #94a3b8;
+        font-size: 14px;
+
+        strong {
+          color: #ffffff;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,18 @@
+<h2 mat-dialog-title>הדבק סכמה</h2>
+
+<mat-dialog-content>
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>JSON או SQL Schema</mat-label>
+    <textarea matInput [(ngModel)]="schema" rows="15" placeholder="הדבק כאן את הסכמה שלך..." [disabled]="loading"></textarea>
+  </mat-form-field>
+
+  <div *ngIf="loading" class="loading-container">
+    <mat-spinner diameter="40"></mat-spinner>
+    <p>מייצר דשבורד...</p>
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button (click)="cancel()" [disabled]="loading">ביטול</button>
+  <button mat-raised-button color="primary" (click)="generate()" [disabled]="loading || !schema.trim()">צור דשבורד</button>
+</mat-dialog-actions>

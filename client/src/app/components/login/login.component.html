@@ -1,0 +1,68 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="logo">
+      <div class="logo-icon">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path d="M14 2 L16 12 L26 14 L16 16 L14 26 L12 16 L2 14 L12 12 Z" 
+                stroke="white" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+          <path d="M22 6 L22 4 M21 5 L23 5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M6 22 L6 20 M5 21 L7 21" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1>DashGen</h1>
+    </div>
+
+    <!-- Login Form -->
+    <div *ngIf="!showRegisterForm">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Sign in to continue to your dashboard</p>
+
+      <form (ngSubmit)="onLogin()">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" [(ngModel)]="username" name="username" placeholder="Enter your username" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" [(ngModel)]="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="btn-login">Sign In</button>
+      </form>
+    </div>
+
+    <!-- Register Form -->
+    <div *ngIf="showRegisterForm">
+      <h2>המשתמש לא קיים</h2>
+      <p class="subtitle">אנא הירשם כדי להמשיך</p>
+
+      <form (ngSubmit)="onRegister()">
+        <div class="form-group">
+          <label>שם משתמש</label>
+          <input type="text" [(ngModel)]="newUser.username" name="newUsername" placeholder="הזן שם משתמש" required>
+        </div>
+
+        <div class="form-group">
+          <label>סיסמה</label>
+          <input type="password" [(ngModel)]="newUser.password" name="newPassword" placeholder="הזן סיסמה" required>
+        </div>
+
+        <div class="form-group">
+          <label>שם פרטי</label>
+          <input type="text" [(ngModel)]="newUser.firstName" name="firstName" placeholder="הזן שם פרטי" required>
+        </div>
+
+        <div class="form-group">
+          <label>שם משפחה</label>
+          <input type="text" [(ngModel)]="newUser.lastName" name="lastName" placeholder="הזן שם משפחה" required>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="btn-login">הירשם</button>
+          <button type="button" class="btn-cancel" (click)="cancelRegister()">ביטול</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
