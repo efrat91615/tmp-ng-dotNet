@@ -1,0 +1,32 @@
+﻿using AutoMapper;
+using DTO;
+using Entities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Services
+{
+    internal class AutoMapping:Profile
+    {
+        public AutoMapping()
+        {
+            CreateMap<User, UserReadOnlyDTO>();
+            CreateMap<UserRegisterDTO, User>();
+            CreateMap<UserLoginDTO, User>();
+            CreateMap<UserLoginDTO, UserReadOnlyDTO>();
+            CreateMap<UserLoginDTO, UserRegisterDTO>();
+            CreateMap<UserUpdateDTO, User>();
+            CreateMap<Category, CategoryDTO>();
+            CreateMap<CategoryDTO, Category>();
+            CreateMap<Product, ProductDTO>();
+            CreateMap<ProductDTO, Product>();
+            CreateMap<Order, OrderDTO>();
+            CreateMap<OrderDTO, Order>();
+            CreateMap<OrdersItem, OrderItemDTO>();
+            CreateMap<OrderItemDTO, OrdersItem>();
+        }
+    }
+}
